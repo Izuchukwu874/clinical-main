@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" xintegrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+     <style>
+        /* Optional: Add smooth transition for background color change */
+        .navbar-custom {
+            transition: background-color 0.3s ease-in-out;
+        }
+
+        /* Custom CSS for the "Strategic Goals" section to create the timeline effect */
+        .timeline-section {
+            position: relative;
+        }
+
+        .timeline-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            width: 2px;
+            height: 100%;
+            background-color: #D69A3E;
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            position: relative;
+           
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            top: 10px;
+            left: 50%;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            transform: translateX(-50%);
+            z-index: 1;
+        }
+
+        .timeline-item:nth-child(odd) .timeline-content {
+            margin-right: 50%;
+            text-align: right;
+            padding-right: 30px;
+            padding: 20px;
+        }
+
+        .timeline-item:nth-child(even) .timeline-content {
+            margin-left: 50%;
+            text-align: left;
+            padding-left: 30px;
+            padding: 20px;
+        }
+
+        .timeline-button {
+            background-color: #04164B;
+            color: white;
+           
+            border: none;
+            padding: 10px 20px;
+        }
+        
+        /* Adjust for smaller screens */
+        @media (max-width: 991px) {
+            .timeline-section::before {
+                left: 20px;
+                transform: none;
+            }
+            .timeline-item::before {
+                left: 20px;
+                transform: none;
+            }
+            .timeline-item:nth-child(odd) .timeline-content,
+            .timeline-item:nth-child(even) .timeline-content {
+                margin: 0;
+                text-align: left;
+                padding-left: 50px;
+                padding-right: 15px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-white bg-opacity-75 ">
+        <nav id="main-nav" class="navbar navbar-expand-lg fixed-top navbar-dark bg-white navbar-custom" style=" padding-top: 2px padding-bottom: 2px; border-radius: 5px;">
+            <div class="container d-flex justify-content-start align-items-center">
+                <a href="#" class="d-flex align-items-center me-auto">
+                    <img src="images/pic2.png" alt="Logo" style="width: 50px; height: 50px;">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link text-dark fs-7" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fs-6   text-dark" aria-current="page" href="programdetails.html">Program Details</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fs-6  text-dark" aria-current="page" href="staff.html">Staff</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fs-6 text-dark" aria-current="page" href="trainees.html">Trainees</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link  fs-6 text-dark" aria-current="page" href="gallery.html">Gallery</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    <section class="text-white text-center d-flex align-items-center justify-content-center bg-opacity-25" style="position: relative; height: 150vh;">
+        <img src="images/pic1.jpg" class="img-fluid" alt="Man and Woman" style="position: absolute; width: 100%; height: 100%; object-fit: cover;">
+        <div class="container py-5" style="z-index: 1; position: relative;">
+            <h1 class="display-6  fw-bold fs-1">Clinical Pastoral Education and Chaplaincy Services</h1>
+            <p class="lead my-4">Unleash the Power of Remote Education: Join our Heroic Journey!</p>
+           
+        </div>
+                
+            <button class="carousel-control-prev" type="button" data-bs-target="#headerCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#headerCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            </button>
+    </section>
+    <!-- Section 1 (Previously Section 2) -->
+    <section class="bg-white py-5 mt-4">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Text Content -->
+                <div class="col-lg-7 col-md-12 mb-4 mb-lg-0">
+                    <h2 class=" fw-bold  mb-3 text-dark" style="font-size: 32px;">Babcock Center for Clinical Pastoral Education and Chaplaincy Services (BCCPE&CS)</h2>
+                    <p class="text-secondary mb-3">Welcome to Clinical Pastoral Education (CPE) at Babcock University Teaching Hospital (BUTH). CPE at Babcock is affiliated with Kettering Health Network CPE Center, Ohio, USA. CPE is a graduate level professional training for seminarians, clergy, and lay persons. It is an experiential-based, group-centered, adult theological education program for seminarians, clergy, healthcare workers, and persons of diverse cultures, ethnic groups, and faith traditions.</p>
+                    <p class="text-secondary mb-0">The goal of the CPE program is to improve students' abilities to engage in pastoral conversations and to provide religious experience in ministry. It also helps students assume pastoral responsibility at clinical sites.</p>
+                </div>
+                <!-- Image on the right -->
+                <div class="col-lg-5 col-md-12 text-center">
+                    <img src="images/pic3.jpg" alt="Image of a man in a suit" class="img-fluid rounded shadow-lg" >
+                </div>
+            </div>
+        </div>
+    </section>
+ 
+
+    <!-- Section 2 (Previously Section 1) -->
+    <section class="py-5 text-white" style="background-color: #DFE6FB;" >
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Image on the left -->
+                <div class="col-lg-6 col-md-12 text-center mb-4 mb-lg-0">
+                    <img src="images/pic4.jpg" alt="Image of a group of people in a meeting" class="img-fluid " style="width: 784px; height: 615px ; border-radius: 10px; object-fit: cover; ">
+                </div>
+                <!-- Text Content on the right -->
+                <div class="col-lg-6 col-md-12 p-4" style="background-color: #04164B;  width:500px;  margin-left: -30px; border-radius: 5px;">
+                    <h2 class="display-5 fw-bold mb-3 p-4"  style="margin-top: 30px;">Clinical Setting</h2>
+                    <p class="mb-1 p-4" style="margin-top: -18px;">Babcock Center for Clinical Pastoral Education and Spiritual Care 
+                        Service is located on a serene plane 45km from Lagos International Airport along Lagos –
+                        Sagamu Express way is Babcock University Teaching Hospital (BUTH). BUTH is 200 bed hospital 
+                        equipped with specialised facilities for Accident and Emergency, Cardiac and Dialysis Center,
+                        ICU and fully automated Radio-diagnostic and Laboratory Center.
+                    </p>
+                   <div class=" px-4">
+                     <button class=" fw-light text-white  " type="button" style="background-color: #04164B;">Learn More</button>
+                   </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- New Strategic Goals Section -->
+    <section class="py-5 bg-white">
+        <div class="container text-center">
+            <p class="btn btn-warning rounded-pill mb-2 fw-bold" style="background-color: white; border: solid #DBBE50; color: #DBBE50;;">WE MAKE A DIFFERENCE</p>
+            <h2 class="display-5 fw-bold text-dark mb-5">STRATEGIC GOALS</h2>
+            <p class="text-secondary mb-5">They should provide a small brief text here before the goals are listed</p>
+            <button class="btn text-white fw-bold rounded-pill mb-4" style="background-color: #D69A3E;">Our Goals</button>
+        </div>
+        <div class="container position-relative">
+            <!-- Vertical line -->
+            <div class="position-absolute top-0 start-50 bg-warning" style="width: 2px; height: calc(97% + 125px);"></div>
+            
+            <!-- Timeline Item 1 -->
+            <div class="row timeline-item d-flex align-items-center mb-5 position-relative">
+                <div class="col-lg-6 text-end">
+                    <div class="me-lg-5 p-4">
+                        <button class="btn btn-dark text-white fw-bold px-4 ms-auto" style="background-color: #535358; border-radius:5px;">Goal 1</button>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-start">
+                    <div class="ms-lg-5 p-4">
+                        <h5 class="text-secondary mb-0 fw-bold text-dark">Life and Work in the Hospital</h5>
+                        <p class="text-secondary mb-0">To help chaplains become familiar with the life and the work of a hospital.
+</p>
+                    </div>
+                </div>
+                <!-- Timeline marker -->
+                <div class="position-absolute top-50 start-50 translate-middle rounded-circle bg-warning p-1" style="width: 20px; height: 20px;"></div>
+            </div>
+
+            <!-- Timeline Item 2 -->
+            <div class="row timeline-item d-flex align-items-center mb-5 position-relative">
+                <div class="col-lg-6 text-end">
+                    <h5 class="text-secondary mb-0 fw-bold text-dark">To be of Service</h5>
+                     <p class="text-secondary mb-0">Through religious ministry, to offer a service to patients, their families, and to staff of this hospital and thereby to help chaplains evaluate their ability to give good pastoral care.</p>
+                </div>
+                <div class="col-lg-6 text-start">
+                    <div class="ms-lg-5 p-4">
+                       
+                    <div class="me-lg-5 p-4">
+                        <button class="btn btn-dark text-white fw-bold  px-4  " style="background-color:#535358; border-radius:5px;">Goal 2</button>
+                    </div>
+                    </div>
+                </div>
+                <!-- Timeline marker -->
+                <div class="position-absolute top-50 start-50 translate-middle rounded-circle bg-warning p-2" style="width: 20px; height: 20px;"></div>
+            </div>
+
+            <!-- Timeline Item 3 -->
+            <div class="row timeline-item d-flex align-items-center mb-5 position-relative">
+                <div class="col-lg-6 text-end">
+                    <div class="me-lg-5 p-4">
+                        <button class="btn btn-dark text-white fw-bold px-4" style="background-color: #535358; border-radius:5px;">Goal 3</button>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-start">
+                    <div class="ms-lg-5 p-4">
+                        <h5 class="text-secondary mb-0 fw-bold text-dark">Having deep understanding</h5>
+                        <p class="text-secondary mb-0">To offer chaplains an opportunity to gain a deeper
+                             understanding of themselves and of their relationships to others: to patients and 
+                             families, peers, supervisors, hospital staff and employees.  Through this experience, 
+                             it is hoped that they will become more sensitive to strengths and weaknesses, and deeper motivations 
+                             of others, and in so doing, to become more aware and understanding of themselves.
+                        </p>
+                    </div>
+                </div>
+                <!-- Timeline marker -->
+                <div class="position-absolute top-50 start-50 translate-middle rounded-circle bg-warning p-2" style="width: 20px; height: 20px;"></div>
+            </div>
+
+            <!-- Timeline Item 4 -->
+            <div class="row timeline-item d-flex align-items-center mb-5 position-relative">
+                <div class="col-lg-6 text-end">
+                    <div class="me-lg-5 p-4">
+                       <h5 class="text-secondary mb-0 fw-bold text-dark">Being conversant with varieties of tools </h5>  
+                    <p class="text-secondary mb-0">To provide an opportunity for chaplains to become familiar with a variety of tools and models for initiating and building pastoral relationships that can be applied to the parish and other forms of pastoral ministry.
+</p> 
+                    </div>
+                </div>
+                <div class="col-lg-6 text-start">
+                    <div class="ms-lg-5 p-4">
+
+                     <button class="btn btn-dark text-white fw-bold px-4" style="background-color: #535358; border-radius:5px;">Goal 4</button>
+                    </div>
+                </div>
+                <!-- Timeline marker -->
+                <div class="position-absolute top-50 start-50 translate-middle rounded-circle bg-warning p-2" style="width: 20px; height: 20px;"></div>
+            </div>
+
+            <!-- Timeline Item 5 -->
+            <div class="row timeline-item d-flex align-items-center mb-5 position-relative">
+                <div class="col-lg-6 text-end">
+                    <div class="me-lg-5 p-4">
+                        <button class="btn btn-dark text-white fw-bold px-4" style="background-color: #535358; border-radius:5px;">Goal 5</button>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-start">
+                    <div class="ms-lg-5 p-4">
+                        <h5 class="text-secondary mb-0 fw-bold text-dark">They should provide brief heading</h5>
+                        <p class="text-secondary mb-0">To help chaplains become aware of resources in both the hospital
+                            and the community that can enrich and supplement their ministry.
+                        </p>
+                    </div>
+                </div>
+                <!-- Timeline marker -->
+                <div class="position-absolute top-50 start-50 translate-middle rounded-circle bg-warning p-2" style="border-radius:5px; width: 20px; height: 20px;"></div>
+            </div>
+        </div>
+    </section>
+   
+      <section id="text-white py-5" style="background-color:#0B36BB">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-2 mb-4">
+                    <img src="images/White Logo.png" class="img-fluid mb-5 mt-5" alt="Babcock University Logo" style="height: 60px;">
+                </div>
+                <p class="small col-md-6 mb-4 fw-light fs-7 mt-5 text-white ">In the realm of academics, knowledge becomes the guiding light that illuminates <br> our paths towards success. In the realm of academics, knowledge becomes a <br> guiding light.</p>
+                <hr class="w-50 mx-auto text-white">
+                <div class="col-md-5 mb-4">
+                    <div class="row col-md-12 mb-4 fw-bold fs-4" style="margin-top: -130px;">
+                        <div class="col-6">
+                            <h5 class="text-white fw-bold">15,459</h5>
+                            <p class="small mb-0 fw-bold text-white">ALUMNI</p>
+                        </div>
+                        <div class="col-md-6">
+                            <h5 class="text-white">21,000</h5>
+                            <p class="small mb-0 text-white">HAPPY STUDENTS</p>
+                        </div>
+                    </div>
+                    <p class="text-white gap-2 mb-2 fs-5 p-4 " style="margin-top: -5px;">Subscribe to our newsletter to get our latest juicy information</p>
+                    <div class="input-group mb-3 text-white text-md-end" style="max-width: 350px; padding-left: 40px; "> 
+                        <span class="input-group-text text-white border-0 ps-1 pe-0">
+                            <i class="fas fa-envelope  text-muted"></i>
+                        </span> 
+                        <input type="email" class="form-control text-white" placeholder="Enter your Email" aria-label="Enter your Email" style="background-color: #0B36BB; border-color:#FFFFFF; color: white;" >
+                        <button class="btn text-white fw-bold btn-subscribe" type="button" style="background-color: #B69E43; border-color: #ffc107;">Subscribe</button>
+                    </div>
+                </div>
+                   <div class="col-lg-2 col-md-6 mb-4 " style="margin-top: -130px;">
+                     <h6 class="text-white fw-bold mb-1 fs-4">Blog</h6> 
+                     <ul class="list-unstyled fs-6">
+                         <li class="mb-2"><a href="#" class="text-white text-decoration-none"><i class="fas fa-angle-right me-2 text-white-50"></i>Guiding Light</a></li>
+                         <li class="mb-2"><a href="#" class="text-white text-decoration-none"><i class="fas fa-angle-right me-2 text-white-50"></i>Academics</a></li>
+                         <li class="mb-2"><a href="#" class="text-white text-decoration-none"><i class="fas fa-angle-right me-2 text-white-50"></i>Research Grants</a></li>
+                         <li class="mb-2"><a href="#" class="text-white text-decoration-none"><i class="fas fa-angle-right me-2 text-white-50"></i>Guiding light</a></li>
+                         <li class="mb-2"><a href="#" class="text-white text-decoration-none"><i class="fas fa-angle-right me-2 text-white-50"></i>Guiding light</a></li>
+                     </ul>
+                 </div>
+
+                 <div class="col-lg-2 col-md-6 mb-4 " style="margin-top: -130px;">
+                     <h6 class="text-white fw-bold mb-4 fs-4">Pages</h6>
+                     <ul class="list-unstyled">
+                         <li class="mb-2"><a href="#" class="text-white text-decoration-none"><i class="fas fa-angle-right me-2 text-white-50"></i>Guiding Light</a></li>
+                         <li class="mb-2"><a href="#" class="text-white text-decoration-none"><i class="fas fa-angle-right me-2 text-white-50"></i>Academics</a></li>
+                         <li class="mb-2"><a href="#" class="text-white text-decoration-none"><i class="fas fa-angle-right me-2 text-white-50"></i>Research Grants</a></li>
+                         <li class="mb-2"><a href="#" class="text-white text-decoration-none"><i class="fas fa-angle-right me-2 text-white-50"></i>Guiding light</a></li>
+                     </ul>
+                 </div>
+
+                 <div class="col-lg-2 col-md-6 mb-4 " style="margin-top: -130px;">
+                     <h6 class="text-white fw-bold mb-4 fs-4">Portfolio</h6>
+                     <ul class="list-unstyled">
+                         <li class="mb-2"><a href="#" class="text-white text-decoration-none"><i class="fas fa-angle-right me-2 text-white-50"></i>Guiding Light</a></li>
+                         <li class="mb-2"><a href="#" class="text-white text-decoration-none"><i class="fas fa-angle-right me-2 text-white-50"></i>Academics</a></li>
+                         <li class="mb-2"><a href="#" class="text-white text-decoration-none"><i class="fas fa-angle-right me-2 text-white-50"></i>Research Grants</a></li>
+                         <li class="mb-2"><a href="#" class="text-white text-decoration-none"><i class="fas fa-angle-right me-2 text-white-50"></i>Guiding light</a></li>
+                         <li class="mb-2"><a href="#" class="text-white text-decoration-none"><i class="fas fa-angle-right me-2 text-white-50"></i>Guiding light</a></li>
+                     </ul>
+                 </div>
+
+                 <div class="col-lg-2 col-md-6 mb-1 mt-1 ">
+                     <h6 class="text-white fw-bold mb-4 fs-4" style="margin-top: -130px;">Extra</h6>
+                     <ul class="list-unstyled">
+                         <li class="mb-2"><a href="#" class="text-white  text-decoration-none"><i class="fas fa-angle-right me-2 text-white-50"></i>Guiding Light</a></li>
+                         <li class="mb-2"><a href="#" class="text-white text-decoration-none"><i class="fas fa-angle-right me-2 text-white-50 "></i>Academics</a></li>
+                         <li class="mb-2"><a href="#" class="text-white text-decoration-none"><i class="fas fa-angle-right me-2 text-white-50 "></i>Research Grants</a></li>
+                         <li class="mb-2"><a href="#" class="text-white text-decoration-none"><i class="fas fa-angle-right me-2 text-white-50 "></i>Guiding light</a></li>
+                     </ul>
+                 </div>
+            </div>
+             </div>
+             
+    </section>
+    <footer class="p-3  " style="background: #092B96; ">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-md-start mb-3 mb-md-0 p-4 ">
+                    <p class="mb-2 text-white small  text-center ">
+                        Home &nbsp;/&nbsp; Academics &nbsp;/&nbsp; Research &nbsp;/&nbsp; Contact &nbsp;/&nbsp; Registry &nbsp;/&nbsp; Finance
+                    </p>
+                    <p class="text-white-50 small mb-0  text-center">
+                        Copyrights &copy; 2025 Ellen G. White SDA Research Centre. All rights reserved.
+                    </p>
+                </div>
+                <div class="col-md-6 text-md-end text-center -ms-1">
+                    <div class="d-flex justify-content-center  gap-3">
+                        <a href="#" class="text-white social-icon-link" style="font-size: 1.5rem;"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="text-white social-icon-link" style="font-size: 1.5rem;"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white social-icon-link" style="font-size: 1.5rem;"><i class="fab fa-google-plus-g"></i></a>
+                        <a href="#" class="text-white social-icon-link" style="font-size: 1.5rem;"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+        
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" xintegrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
+
